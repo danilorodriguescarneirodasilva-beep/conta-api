@@ -42,7 +42,9 @@ registra a movimentação. O controller só chama o service.
 ## Como rodar
 
 ```bash
-.\mvnw.cmd spring-boot:run 
+.\mvnw.cmd spring-boot:run
+```
+
 ## Como testar no Postman
 
 1. `POST http://localhost:8080/contas?nomeTitular=Maria`
